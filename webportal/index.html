@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Internes Webportal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div>
+      <p class="label">Internes Webportal</p>
+      <h1>Nordstern Services GmbH</h1>
+      <p class="subtitle">Übersicht für IT Support, Systemstatus und interne Wartungshinweise.</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="cards">
+      <article class="card">
+        <h2>Portalversion</h2>
+        <p id="version" class="value">v1.0</p>
+        <p>Diese Angabe kann im Projekt angepasst werden.</p>
+      </article>
+
+      <article class="card">
+        <h2>Aktuelles Datum</h2>
+        <p id="today" class="value">wird geladen</p>
+        <p>Das Datum wird automatisch per JavaScript gesetzt.</p>
+      </article>
+
+      <article class="card">
+        <h2>Servicezeit</h2>
+        <p class="value">09:00 bis 16:00</p>
+        <p>Montag bis Freitag, außer an Feiertagen.</p>
+      </article>
+    </section>
+
+    <section class="section">
+      <h2>Systemstatus</h2>
+
+      <div class="status-list">
+        <div class="status online">
+          <span></span>
+          <div>
+            <h3>Webportal</h3>
+            <p>Online und erreichbar</p>
+          </div>
+        </div>
+
+        <div class="status online">
+          <span></span>
+          <div>
+            <h3>Fileserver</h3>
+            <p>Keine bekannte Störung</p>
+          </div>
+        </div>
+
+        <div class="status warning">
+          <span></span>
+          <div>
+            <h3>VPN</h3>
+            <p>Einzelne Verbindungsprobleme werden geprüft</p>
+          </div>
+        </div>
+
+        <div class="status online">
+          <span></span>
+          <div>
+            <h3>Drucker</h3>
+            <p>Keine bekannte Störung</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Wartungshinweis</h2>
+      <div class="notice">
+        <p id="maintenanceText">
+          Am Freitag findet zwischen 14:00 und 15:00 Uhr eine kurze Wartung am internen Webportal statt.
+        </p>
+      </div>
+    </section>
+
+    <section class="section support">
+      <div>
+        <h2>IT Support</h2>
+        <p>Bei technischen Problemen wenden Sie sich bitte an den internen IT Support.</p>
+      </div>
+
+      <div class="contact">
+        <p class="contact-label">E-Mail</p>
+        <a id="supportEmail" href="mailto:support@nordstern.local">support@nordstern.local</a>
+
+        <p class="contact-label">Telefon</p>
+        <p>06142 000 100</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Internes Webportal der Nordstern Services GmbH</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

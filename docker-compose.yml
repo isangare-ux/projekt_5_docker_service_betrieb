@@ -1,0 +1,18 @@
+services:
+  webportal:
+    image: nginx:alpine
+    container_name: nordstern-webportal
+    ports:
+      - "8090:80"
+    volumes:
+        #:ro = Container darf diesen Ordner nur lesen, aber nicht verändern
+      - ./webportal:/usr/share/nginx/html:ro
+    networks:
+          portal_net:
+    restart: unless-stopped
+    
+networks:
+  # Definiert ein eigenes Docker-Netzwerk fuer das Webportal.
+  portal_net:
+    # Legt den sichtbaren Netzwerknamen in Docker fest.
+    name: portal_net
